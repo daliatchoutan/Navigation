@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">DreamApp</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="create_account">Create Account</string>
+    <string name="enter_your_name">Enter your name</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="dream_job_title">🌟 My Dream Job: Software Engineer</string>
+    <string name="explore_more">Explore More</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_profile">Profile</string>
+    <string name="job_image_desc">Job Image</string>
+    <string name="welcome_dalia">Welcome DALIA ✨</string>
+    <string name="explore_the_universe_of_your_dreams">Explore the universe of your dreams</string>
+    <string name="astronaut_dream">Astronaut Dream</string>
+    <string name="the_astronaut_dream">The Astronaut Dream</string>
+    <string name="my_journey_to_the_stars">My Journey to the Stars</string>
+    <string name="when_i_was_a_child_i_dreamed_of_becoming_an_astronaut_i_was_fascinated_by_the_sky_the_moon_and_the_stars_i_could_spend_hours_looking_up_imagining_traveling_through_space_n_nneil_armstrong_was_my_hero_as_i_grew_older_some_friends_discouraged_me_and_living_in_cameroon_made_the_path_seem_unclear_but_that_dream_remains_a_beautiful_part_of_me">When I was a child, I dreamed of becoming an astronaut. I was fascinated by the sky, the moon, and the stars. I could spend hours looking up, imagining traveling through space.\n\nNeil Armstrong was my hero. As I grew older, some friends discouraged me, and living in Cameroon made the path seem unclear. But that dream remains a beautiful part of me.</string>
+    <string name="deep_sky">Deep Sky</string>
+    <string name="the_moon">The Moon</string>
+    <string name="discover_more">Discover More</string>
+</resources>
